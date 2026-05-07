@@ -24,8 +24,8 @@
       --accent: #8f3f2a;
       --accent-2: #1f6f6b;
       --gold: #b6843b;
-      --shadow: 0 24px 70px rgba(73, 48, 26, .12);
-      --max: 1180px;
+      --shadow: 0 18px 48px rgba(73, 48, 26, .10);
+      --max: 860px;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -41,9 +41,9 @@
       line-height: 1.78;
       letter-spacing: 0;
     }
-    .page { width: min(var(--max), calc(100vw - 32px)); margin: 0 auto; }
+    .page { width: min(var(--max), calc(100vw - 28px)); margin: 0 auto; }
     header.hero {
-      padding: clamp(42px, 7vw, 88px) 0 clamp(26px, 4vw, 42px);
+      padding: clamp(36px, 8vw, 72px) 0 clamp(24px, 4vw, 36px);
       border-bottom: 2px solid var(--ink);
       position: relative;
     }
@@ -61,8 +61,8 @@
     .eyebrow::before { content: ""; width: 38px; height: 2px; background: var(--accent); display: inline-block; }
     h1 {
       font-family: "Noto Serif TC", serif;
-      font-size: clamp(42px, 8vw, 92px);
-      line-height: .98;
+      font-size: clamp(38px, 9vw, 78px);
+      line-height: 1.04;
       margin: 0;
       letter-spacing: 0;
       max-width: 880px;
@@ -74,47 +74,9 @@
       margin: 24px 0 0;
       font-weight: 500;
     }
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 26px;
-    }
-    .meta-row span {
-      border: 1px solid var(--line-strong);
-      background: rgba(255,250,242,.68);
-      padding: 7px 11px;
-      font-size: 13px;
-      font-weight: 700;
-      color: #51483f;
-    }
     .layout {
-      display: grid;
-      grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
-      gap: clamp(24px, 4vw, 58px);
-      align-items: start;
-      padding: clamp(28px, 5vw, 54px) 0 80px;
+      padding: clamp(20px, 5vw, 42px) 0 72px;
     }
-    nav.toc {
-      position: sticky;
-      top: 20px;
-      padding: 18px 0;
-      border-top: 2px solid var(--ink);
-      border-bottom: 1px solid var(--line-strong);
-      max-height: calc(100vh - 40px);
-      overflow: auto;
-    }
-    nav.toc strong { display: block; font-family: "Noto Serif TC", serif; font-size: 18px; margin-bottom: 12px; }
-    nav.toc a {
-      display: block;
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 14px;
-      line-height: 1.45;
-      padding: 8px 0;
-      border-top: 1px solid rgba(185,170,155,.55);
-    }
-    nav.toc a:hover { color: var(--accent); }
     article {
       background: rgba(255,250,242,.7);
       box-shadow: var(--shadow);
@@ -181,24 +143,68 @@
       box-shadow: 0 10px 30px rgba(37,33,28,.12);
     }
     @media (max-width: 880px) {
-      .page { width: min(100vw - 24px, var(--max)); }
-      .layout { grid-template-columns: 1fr; padding-top: 22px; }
-      nav.toc { position: relative; top: auto; max-height: none; columns: 2; }
-      nav.toc strong { columns: all; }
+      .page { width: min(100vw - 20px, var(--max)); }
+      .layout { padding-top: 18px; }
       article { box-shadow: none; }
-      .doc-section { padding: 24px 18px; }
-      p { font-size: 16px; }
+      .doc-section { padding: 24px 17px; }
+      p { font-size: 17px; line-height: 1.82; }
       .top-link { display: none; }
     }
     @media (max-width: 560px) {
-      nav.toc { columns: 1; }
-      table { min-width: 720px; }
-      .meta-row span { width: 100%; }
+      body {
+        background:
+          linear-gradient(180deg, rgba(143,63,42,.045) 1px, transparent 1px),
+          var(--paper);
+        background-size: 34px 34px, auto;
+      }
+      .page { width: 100%; }
+      header.hero {
+        width: calc(100vw - 28px);
+        margin: 0 auto;
+        padding-top: 30px;
+      }
+      .eyebrow { font-size: 12px; margin-bottom: 14px; }
+      .eyebrow::before { width: 28px; }
+      h1 { font-size: clamp(30px, 10vw, 42px); line-height: 1.12; }
+      .dek { font-size: 17px; line-height: 1.7; margin-top: 18px; }
+      .layout { padding-top: 14px; }
+      article { border-left: 0; border-right: 0; background: rgba(255,250,242,.88); }
+      .doc-section { padding: 24px 16px 28px; }
+      h2 { font-size: 24px; line-height: 1.35; }
+      ul { padding: 14px 14px 14px 24px; }
+      .table-wrap { overflow: visible; border: 0; background: transparent; margin-top: 12px; }
+      table, thead, tbody, tr, th, td { display: block; width: 100%; min-width: 0; }
+      thead { display: none; }
+      tr {
+        border: 1px solid var(--line-strong);
+        background: var(--panel);
+        margin: 0 0 12px;
+      }
+      td {
+        border-right: 0;
+        padding: 10px 12px 12px;
+        white-space: normal;
+      }
+      td:first-child {
+        background: #342a22;
+        color: #fff8ed;
+        font-size: 16px;
+      }
+      td:not(:first-child)::before {
+        display: block;
+        font-size: 12px;
+        font-weight: 900;
+        color: var(--accent-2);
+        margin-bottom: 3px;
+      }
+      td:nth-child(2)::before { content: "董事長交代"; }
+      td:nth-child(3)::before { content: "初步負責方向"; }
+      td:nth-child(4)::before { content: "時間感"; }
     }
     @media print {
       body { background: #fff; }
       .layout { display: block; }
-      nav.toc, .top-link { display: none; }
+      .top-link { display: none; }
       article { box-shadow: none; border: 0; }
       .doc-section { page-break-inside: avoid; padding: 22px 0; }
       a { color: inherit; }
@@ -211,35 +217,8 @@
       <div class="eyebrow">Board Meeting Notes</div>
       <h1>5月6號董事會議</h1>
       <p class="dek">董事長談股東與董事規劃、公司架構、診所開設、內控節奏與後續交辦事項。</p>
-      <div class="meta-row">
-        <span>整理日期：2026-05-07</span>
-        <span>錄音長度：約 24 分 17 秒</span>
-        <span>用途：內部分享閱讀版</span>
-      </div>
     </header>
     <div class="layout">
-      <nav class="toc" aria-label="章節目錄">
-        <strong>章節</strong>
-        <a href="#actions">先抓交辦事項</a>
-<a href="#section-02">01. 先驗證今天的效果：120 位創始精英與 86 位投資意向</a>
-<a href="#section-03">02. 台北與台中的場地：台中繼續找，台北要先查清楚能不能合法開</a>
-<a href="#section-04">03. 董事長目前的工作：寫制度，不只是寫比例</a>
-<a href="#section-05">04. 公司架構核心：投資人不要直接投康瑞，要先進康沐投資這個 SPV</a>
-<a href="#section-06">05. 康瑞董事與形象角色：修哥是專業代表，娜姐是貴婦代表</a>
-<a href="#section-07">06. 康匯直銷公司的董事安排：三席董事，年輕的人先掛董事就好</a>
-<a href="#section-08">07. 下週公司設立順序：康沐投資先出來，康匯同步，康瑞最後</a>
-<a href="#section-09">08. 董監事酬勞與真正做事的人：前期先不拿，賺錢後再分</a>
-<a href="#section-10">09. 董事長的分配原則：照上市公司規格，成功大家賺，不成功大家一起輸</a>
-<a href="#section-11">10. 台北診所要先解決的執行問題：合法、管線、空間分區、設備清單</a>
-<a href="#section-12">11. 你們不是人頭，是實際經營者：有實權，就要負責任</a>
-<a href="#section-13">12. 內控與帳務：不要再靠人情相信人，要靠制度管事</a>
-<a href="#section-14">13. 禮拜二台北看場：中午出發，下午一點開始，看兩個地方</a>
-<a href="#section-15">14. 療程、價格、網站研究：後面再做，先不要被細節拉走</a>
-<a href="#section-16">15. 醫師合作策略：先把廟建好，神明自然會來</a>
-<a href="#section-17">16. 節奏控制：今天講得很熱，但要踩一下煞車，兩週內收款</a>
-<a href="#section-18">17. 最後送件順序：投資款先進來，董監事最後補，收到差不多就送件</a>
-<a href="#section-19">後續工作清單</a>
-      </nav>
       <article>
         <section class="doc-section" id="actions">
 <h2>先抓交辦事項</h2>
