@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5月6號董事會議</title>
+  <meta name="description" content="5月6號董事會議整理：股東董事規劃、公司架構、診所開設與後續交辦事項。">
+  <meta property="og:title" content="5月6號董事會議">
+  <meta property="og:description" content="股東董事規劃、公司架構、診所開設與後續交辦事項整理。">
+  <meta property="og:type" content="article">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f4ef;
+      --ink: #25211c;
+      --muted: #6e655a;
+      --line: #d9d0c4;
+      --line-strong: #b9aa9b;
+      --panel: #fffaf2;
+      --panel-2: #efe7dc;
+      --accent: #8f3f2a;
+      --accent-2: #1f6f6b;
+      --gold: #b6843b;
+      --shadow: 0 24px 70px rgba(73, 48, 26, .12);
+      --max: 1180px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, rgba(143,63,42,.06) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(31,111,107,.045) 1px, transparent 1px),
+        var(--paper);
+      background-size: 44px 44px, 44px 44px, auto;
+      font-family: "Noto Sans TC", "PingFang TC", sans-serif;
+      line-height: 1.78;
+      letter-spacing: 0;
+    }
+    .page { width: min(var(--max), calc(100vw - 32px)); margin: 0 auto; }
+    header.hero {
+      padding: clamp(42px, 7vw, 88px) 0 clamp(26px, 4vw, 42px);
+      border-bottom: 2px solid var(--ink);
+      position: relative;
+    }
+    .eyebrow {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      color: var(--accent);
+      font-weight: 900;
+      font-size: 14px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .eyebrow::before { content: ""; width: 38px; height: 2px; background: var(--accent); display: inline-block; }
+    h1 {
+      font-family: "Noto Serif TC", serif;
+      font-size: clamp(42px, 8vw, 92px);
+      line-height: .98;
+      margin: 0;
+      letter-spacing: 0;
+      max-width: 880px;
+    }
+    .dek {
+      max-width: 760px;
+      font-size: clamp(18px, 2.1vw, 24px);
+      color: #4f473e;
+      margin: 24px 0 0;
+      font-weight: 500;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+    .meta-row span {
+      border: 1px solid var(--line-strong);
+      background: rgba(255,250,242,.68);
+      padding: 7px 11px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #51483f;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+      gap: clamp(24px, 4vw, 58px);
+      align-items: start;
+      padding: clamp(28px, 5vw, 54px) 0 80px;
+    }
+    nav.toc {
+      position: sticky;
+      top: 20px;
+      padding: 18px 0;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--line-strong);
+      max-height: calc(100vh - 40px);
+      overflow: auto;
+    }
+    nav.toc strong { display: block; font-family: "Noto Serif TC", serif; font-size: 18px; margin-bottom: 12px; }
+    nav.toc a {
+      display: block;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      line-height: 1.45;
+      padding: 8px 0;
+      border-top: 1px solid rgba(185,170,155,.55);
+    }
+    nav.toc a:hover { color: var(--accent); }
+    article {
+      background: rgba(255,250,242,.7);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(185,170,155,.8);
+    }
+    .doc-section {
+      padding: clamp(24px, 4.4vw, 54px);
+      border-top: 1px solid var(--line);
+    }
+    .doc-section:first-child { border-top: 0; }
+    h2 {
+      font-family: "Noto Serif TC", serif;
+      font-size: clamp(25px, 3.1vw, 40px);
+      line-height: 1.28;
+      margin: 0 0 18px;
+      letter-spacing: 0;
+    }
+    h3 { font-size: 21px; margin: 28px 0 12px; }
+    p { margin: 0 0 17px; font-size: 17px; }
+    .label {
+      display: inline-block;
+      margin: 18px 0 10px;
+      padding: 4px 9px;
+      background: var(--ink);
+      color: var(--panel);
+      font-size: 13px;
+      font-weight: 900;
+      line-height: 1.4;
+    }
+    ul {
+      margin: 8px 0 22px;
+      padding: 16px 20px 14px 30px;
+      background: color-mix(in oklab, var(--panel-2) 54%, white);
+      border-left: 4px solid var(--accent-2);
+    }
+    li { margin: 7px 0; }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0 30px;
+      border: 1px solid var(--line-strong);
+      background: var(--panel);
+    }
+    table { border-collapse: collapse; width: 100%; min-width: 820px; font-size: 15px; }
+    th, td { border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); padding: 13px 14px; vertical-align: top; }
+    th:last-child, td:last-child { border-right: 0; }
+    tr:last-child td { border-bottom: 0; }
+    th { background: #342a22; color: #fff8ed; text-align: left; font-weight: 900; white-space: nowrap; }
+    td:first-child { font-weight: 900; color: var(--accent); white-space: nowrap; }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
+    code { background: #efe4d5; padding: 2px 5px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; }
+    .top-link {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--ink);
+      background: var(--panel);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 900;
+      box-shadow: 0 10px 30px rgba(37,33,28,.12);
+    }
+    @media (max-width: 880px) {
+      .page { width: min(100vw - 24px, var(--max)); }
+      .layout { grid-template-columns: 1fr; padding-top: 22px; }
+      nav.toc { position: relative; top: auto; max-height: none; columns: 2; }
+      nav.toc strong { columns: all; }
+      article { box-shadow: none; }
+      .doc-section { padding: 24px 18px; }
+      p { font-size: 16px; }
+      .top-link { display: none; }
+    }
+    @media (max-width: 560px) {
+      nav.toc { columns: 1; }
+      table { min-width: 720px; }
+      .meta-row span { width: 100%; }
+    }
+    @media print {
+      body { background: #fff; }
+      .layout { display: block; }
+      nav.toc, .top-link { display: none; }
+      article { box-shadow: none; border: 0; }
+      .doc-section { page-break-inside: avoid; padding: 22px 0; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page" id="top">
+    <header class="hero">
+      <div class="eyebrow">Board Meeting Notes</div>
+      <h1>5月6號董事會議</h1>
+      <p class="dek">董事長談股東與董事規劃、公司架構、診所開設、內控節奏與後續交辦事項。</p>
+      <div class="meta-row">
+        <span>整理日期：2026-05-07</span>
+        <span>錄音長度：約 24 分 17 秒</span>
+        <span>用途：內部分享閱讀版</span>
+      </div>
+    </header>
+    <div class="layout">
+      <nav class="toc" aria-label="章節目錄">
+        <strong>章節</strong>
+        <a href="#actions">先抓交辦事項</a>
+<a href="#section-02">01. 先驗證今天的效果：120 位創始精英與 86 位投資意向</a>
+<a href="#section-03">02. 台北與台中的場地：台中繼續找，台北要先查清楚能不能合法開</a>
+<a href="#section-04">03. 董事長目前的工作：寫制度，不只是寫比例</a>
+<a href="#section-05">04. 公司架構核心：投資人不要直接投康瑞，要先進康沐投資這個 SPV</a>
+<a href="#section-06">05. 康瑞董事與形象角色：修哥是專業代表，娜姐是貴婦代表</a>
+<a href="#section-07">06. 康匯直銷公司的董事安排：三席董事，年輕的人先掛董事就好</a>
+<a href="#section-08">07. 下週公司設立順序：康沐投資先出來，康匯同步，康瑞最後</a>
+<a href="#section-09">08. 董監事酬勞與真正做事的人：前期先不拿，賺錢後再分</a>
+<a href="#section-10">09. 董事長的分配原則：照上市公司規格，成功大家賺，不成功大家一起輸</a>
+<a href="#section-11">10. 台北診所要先解決的執行問題：合法、管線、空間分區、設備清單</a>
+<a href="#section-12">11. 你們不是人頭，是實際經營者：有實權，就要負責任</a>
+<a href="#section-13">12. 內控與帳務：不要再靠人情相信人，要靠制度管事</a>
+<a href="#section-14">13. 禮拜二台北看場：中午出發，下午一點開始，看兩個地方</a>
+<a href="#section-15">14. 療程、價格、網站研究：後面再做，先不要被細節拉走</a>
+<a href="#section-16">15. 醫師合作策略：先把廟建好，神明自然會來</a>
+<a href="#section-17">16. 節奏控制：今天講得很熱，但要踩一下煞車，兩週內收款</a>
+<a href="#section-18">17. 最後送件順序：投資款先進來，董監事最後補，收到差不多就送件</a>
+<a href="#section-19">後續工作清單</a>
+      </nav>
+      <article>
+        <section class="doc-section" id="actions">
+<h2>先抓交辦事項</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>項目</th><th>董事長交代</th><th>初步負責方向</th><th>時間感</th></tr></thead>
+<tbody>
+<tr><td>台北場地合法性</td><td>問清楚能不能開診所，使用執照、消防、法規、管線、水路、風險都要查清楚</td><td>台北場地負責團隊，必要時找專業顧問公司</td><td>立刻處理，禮拜二看場前要先問</td></tr>
+<tr><td>禮拜二看場</td><td>中午出發，下午 1 點開始看，安排至少兩個地點，預留時間並跟仲介約好</td><td>負責台北場地的人</td><td>禮拜二下午</td></tr>
+<tr><td>台中場地</td><td>台中繼續努力找</td><td>台中團隊</td><td>持續</td></tr>
+<tr><td>診所規劃顧問</td><td>找能處理診所法規、消防、執照、功能規劃的顧問，不要自己亂摸索</td><td>負責診所開設的人</td><td>立刻找</td></tr>
+<tr><td>設備與廠商</td><td>修哥找設備、廠商、採購清單，列出需要買什麼，落實比價</td><td>修哥</td><td>場地與診所方向確定後立即推進</td></tr>
+<tr><td>公司架構</td><td>康沐投資先做，投資人投康沐，再由康沐投資康瑞；康匯直銷公司同步申請；康瑞最後設立或完成</td><td>董事長主導架構，團隊配合名單與文件</td><td>這週預查，下週開始收款與申請</td></tr>
+<tr><td>投資收款</td><td>名稱預查下來後，開籌備處帳戶，下週開始讓投資人匯款，最慢兩週內要收</td><td>負責公司設立與投資人文件的人</td><td>下週開始，兩週內</td></tr>
+<tr><td>董監事安排</td><td>先把基本位置喬好，董監事最後再進款、送件；多數用法人代表較安全</td><td>董事長與核心團隊確認名單</td><td>投資款收得差不多後</td></tr>
+<tr><td>內控與帳務</td><td>帳要公開，不能靠人情管帳，要用制度、ERP、憑證、簽收、權限控管</td><td>董事長定制度，執行團隊落實</td><td>公司一開始就要設</td></tr>
+<tr><td>療程與價格</td><td>後續再研究韓國、台灣、大陸網站，拆出哪些項目做犧牲打、哪些照台灣價</td><td>產品與營運團隊</td><td>場地與合法開設先確定後</td></tr>
+<tr><td>醫師合作</td><td>不急著現在談正式醫師；掛牌醫師可先找廠商協助，真正醫師等診所快完成再帶來看</td><td>修哥與醫療端人脈</td><td>診所快成形後</td></tr>
+</tbody></table></div>
+<hr>
+</section>
+<section class="doc-section" id="section-02">
+<h2>01. 先驗證今天的效果：120 位創始精英與 86 位投資意向</h2>
+<p class="label">重點：</p>
+<ul><li>董事長先要求每件事情都要快速驗證方向是否達標。</li><li>今天現場大約 120 人，可轉為創始精英。</li><li>若每位創始精英再帶 4 人，會多出約 500 人；再裂變一次可能到 2,000 人。</li><li>創始合夥與投資意向約 86 人，表示市場對方向有高度認同。</li><li>今天 PPT 做得漂亮，董事長也提到 AI 的效果已經看得出來。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>好，來，我們最後快速十分鐘講一下。做每件事情都要快速驗證，我們做的方向到底有沒有達到目標。</p>
+<p>今天人都滿滿的。簽名代表大概 120 個人，今天來到的這 120 個人，可以成為創始精英。這 120 個創始精英，每個人如果可以帶 4 個人，就多 500 個人。500 個新人再裂變一次，就 2,000 人了。所以這一關，基本上今天的效果是好的。</p>
+<p>第二個，給你們看數據。創始合夥、想要投資的，算一算有 86 個。100 多個人要重新經營，86 個人要投資，這表示我們這個方向人家是認同的。</p>
+<p>今天 PPT 做得很漂亮，這個 PPT 是 AI 做的，已經掌握到 AI 的效果，AI 員工的感覺已經看得出來。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-03">
+<h2>02. 台北與台中的場地：台中繼續找，台北要先查清楚能不能合法開</h2>
+<p class="label">重點：</p>
+<ul><li>台中場地繼續找。</li><li>台北場地若可行，租金雖高，但若空間大、裝潢好，本身會有廣告與帶人的效果。</li><li>醫美服務要做到讓顧客滿意，初期甚至要用補做、加送來把口碑做起來。</li><li>台北診所不能只看裝潢，使用執照、消防、醫療法規、開設風險都要先確認。</li><li>董事長要求團隊找專業顧問，不要自己浪費時間摸索。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>台中繼續努力找。台北這個地方，如果 OK 的話也可以。台北本來有些地方想改診所，後來發現使用問題、執照問題、醫療相關的問題太麻煩，不敢去承擔那個風險。</p>
+<p>台北那個地方雖然租金貴，但是如果把一些其他花費省下來攤提，而且空間大一點、裝潢好一點，其實它本身就有廣告效果，也有帶人的效果。</p>
+<p>醫美真的會自己傳。消費者會自己介紹，醫美不用完全靠上線。只要服務做到讓客人滿意，初期就是做到百分百滿意。不行就再多送一次，再來做一次，沒效果就再送一次。以前店就是靠這樣起來的。</p>
+<p>現在資本市場的問題解決了，接下來診所就要想辦法。朋友很重要，甚至要找專業顧問。現在新的法規、消防、執照，你們問我，我也要找最新的。所以你們去找一下，有沒有顧問公司可以幫我們把整個規劃弄出來。</p>
+<p>功能依照我們的需求，設計風格是設計師的事，但法規、消防、執照這些東西，有沒有公司可以幫我們搞定。你說不會，不會就去問，反正這些都是要花錢請人家做的，不用自己浪費時間。</p>
+<p>這部分你們趕快去處理，要把它當成是你們自己要開的。先去研究各種方案，最後跟我講結果就好。不要什麼都直接問我，很多事情我也不知道，法規一直改，我怎麼會都知道？我還要規劃其他事情。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-04">
+<h2>03. 董事長目前的工作：寫制度，不只是寫比例</h2>
+<p class="label">重點：</p>
+<ul><li>董事長現在要寫的是制度與講法，讓制度真的跑得起來、賺得到錢。</li><li>不是只寫幾趴、幾趴的分配。</li><li>他提到三四五概念：做三口、開四條線、輔導五代，之後自然滾雪球。</li><li>團隊不要把可以自己查、自己找顧問處理的事情都丟回董事長。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>我現在在寫制度，不是寫說幾趴、幾趴而已。我要寫這個制度怎麼講，怎麼實際跑下去才會賺到錢。制度寫出來要講得出口，還要讓人覺得容易。</p>
+<p>你要定出口號。為什麼講三四五？就是做三口、開四條線，然後生根，努力輔導五代。第六代之後就會無限延伸，但輔導五代，它就會滾雪球，所以叫三四五概念。是不是很好記？做三口、開四條線、領五代。</p>
+<p>我旁邊還有試算表，要算年收入會多少，我還在寫這個。所以你們不要叫我再去處理你們那些可以自己處理的事情。我去處理你們的事情，我就沒有時間寫這個了。</p>
+<p>專業分工就是大家要把自己的工作做好。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-05">
+<h2>04. 公司架構核心：投資人不要直接投康瑞，要先進康沐投資這個 SPV</h2>
+<p class="label">重點：</p>
+<ul><li>投資人不直接投康瑞，因為未來股東會、變更、上市流程會很麻煩。</li><li>先成立 SPV / 控股公司，暫定為康沐投資。</li><li>康沐投資再去投資康瑞，讓治理與股東管理比較單純。</li><li>每個人都會有位置，但先把主架構完成，副架構後面再補。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>康瑞公司下個禮拜會出來。現在這些投資的人，不會直接投資康瑞。這麼多人如果都在康瑞，以後開股東會很麻煩，要變更、要上市，要那麼多人去開會，太麻煩。</p>
+<p>所以我們會成立一個 SPV，叫控股公司。這家公司暫定叫康沐投資。每個人要有適合的位置。</p>
+<p>康沐投資是控股公司，後面可能還會有康沐美容、康沐美容科技股份有限公司之類的公司。台北坪數那麼大，我也不想全部都用診所，可能一半申請美容，所以會多一些公司。出去名片還是同一個康沐體系，大家都有位置。</p>
+<p>我們先把核心解出來，主架構先申請，副架構後面再申請。現在主架構如果下個禮拜就要申請，就要先弄康匯，因為康匯是直銷公司，要報備、要送公平會，後續流程才跑得動。康沐投資也要先申請，不然它怎麼去投資康瑞？</p>
+<hr>
+</section>
+<section class="doc-section" id="section-06">
+<h2>05. 康瑞董事與形象角色：修哥是專業代表，娜姐是貴婦代表</h2>
+<p class="label">重點：</p>
+<ul><li>康瑞的董事長安排修哥，定位是專業代表。</li><li>娜姐安排副董事長，定位是貴婦代表，也可連到台中副院長、公關角色。</li><li>這些角色未必負責全部營運或財務，而是有形象與對外合作功能。</li><li>台北也會有副院長或顧問角色，但要專業、形象好。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>康瑞的董事長就是修哥，還有兩個董事。另外一個董事給娜姐做，所以娜姐是副董事長，修哥是董事長。我們還會有一個名人，這也要有形象條件。</p>
+<p>娜姐從形象角度可以當貴婦代表，所以她是貴婦代表副董事長；修哥是專業代表董事長。娜姐不是去管理全部營運，不負責整個營運或財務，那些會另外有人處理。她就是掛副董事長。</p>
+<p>她平常在台中，如果台中做得好，她可以有副院長這種身份，去接觸貴婦。所以她是副董事長、副院長。我們台北也有名額，台北也可以有副院長，但要專業、形象好。</p>
+<p>這種人也不一定是上班員工，可能是顧問。大型機構都會有公關角色，也會有一份薪水，薪水不高，負責處理高端客戶、抗老化這些需求。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-07">
+<h2>06. 康匯直銷公司的董事安排：三席董事，年輕的人先掛董事就好</h2>
+<p class="label">重點：</p>
+<ul><li>康匯是直銷公司，規劃三席董事。</li><li>經銷商代表可能安排裕宏。</li><li>年輕的人可以先掛董事，不一定要掛董事長或其他長字頭職稱。</li><li>董事已經很大，經濟部資料上也看得到名字。</li><li>其他人可安排在康沐投資或其他公司，不一定直接掛康瑞。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>我現在的規劃是這樣：康匯就是直銷公司，康匯會有三席董事。經銷商代表這部分要有一席，目前裕宏這個部分，經銷商代表可能就是裕宏，因為也沒有比他更強的。</p>
+<p>所以我們讓你當康匯的董事。董事就好。因為你年紀還新，不要當長，就講董事就好。年紀太新，掛長也不適合。有時候掛職稱在身上，長字頭也要給年紀。董事就很大了，不需要再去掛什麼長。</p>
+<p>康匯這邊不是每個人都要掛董事長，就是董事長、董事、董事。董事就很大，經濟部資料上也可以看到你的名字。</p>
+<p>像其他人，就看安排在康沐投資，或其他後續公司。直接去掛康瑞，還是要醫療專業，或者真正參與診所發展。康瑞名人那一類，我會給醫生或更專業的人掛，這樣比較合理。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-08">
+<h2>07. 下週公司設立順序：康沐投資先出來，康匯同步，康瑞最後</h2>
+<p class="label">重點：</p>
+<ul><li>下週要照順序推進。</li><li>康沐投資要先成立，讓投資人先投進控股公司。</li><li>康匯直銷公司同步申請，因為要報備公平會。</li><li>康瑞作為診所/醫美營運主體，會在後面設立或完成。</li><li>董監事與法人代表採法人派任方式，比個人直接掛更安全。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>下禮拜要先順序來。第一個，康匯這邊我要送資料。康匯百分之百由康沐投資持有，康匯本身不對外投資。三董一監，你一個董、裕宏一個，另外一個我再看大家要掛哪一間。</p>
+<p>康匯是直銷公司，但董事都用法人派任，這樣要換也比較 OK。</p>
+<p>下禮拜也要把康沐投資弄好。名單弄好，就問他們要不要匯進來控股公司，合約叫他們來簽。康沐成立的時候，康沐投資再去成立康匯、康瑞。</p>
+<p>康瑞這邊，修哥當法人代表董事長，其他人就當康沐投資的法人代表。前面職稱是董事，後面是你的名字。不要用個人代表，用法人代表比較安全，也比較單純。名字看得到，但後面的負責主體是那家法人公司。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-09">
+<h2>08. 董監事酬勞與真正做事的人：前期先不拿，賺錢後再分</h2>
+<p class="label">重點：</p>
+<ul><li>掛董監事初期不一定有酬勞。</li><li>前兩年或本錢回來以前，董監事酬勞先不要膨脹。</li><li>有獲利後，董監事可以分酬勞。</li><li>真正投入規劃、跑腿、決策的人，要另有報酬，不能只有股份、沒有實際補償。</li><li>報酬形式可以是現金，也可以是股票或選擇權。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>掛董監事這件事要先講清楚。我們這麼多年董監事都沒有酬勞。以後如果有賺錢，董監事還是會分一些酬勞，但前兩年還沒有賺錢、本錢還沒有回來之前，董監事部分先不要。</p>
+<p>有獲利回來之後，董監事才另外分酬勞。否則董監事只是開會而已，沒有執行。</p>
+<p>但真正有做事情的人，當然要另外算。比如康瑞接下來修哥在規劃經營，他有去跑、去花時間，時間也是錢。所以修哥如果真的做規劃、做經營，雖然他是康瑞股東，康瑞也要付薪資給修哥，或者寫另一條，賺錢之後另外分給董事。</p>
+<p>兩種方式：一個是給現金報酬，一個是給股票。你要領薪水，還是領股票？一個月五萬、八萬的薪水，跟一個月五萬、八萬的股票，股票如果乘以十倍，就是五十萬、八十萬。</p>
+<p>你去看很多公司，創辦人或重要主管常拿的是股票或股票選擇權。對公司來講，現金壓力比較小；對你們來講，如果公司起來，股票的好處更大。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-10">
+<h2>09. 董事長的分配原則：照上市公司規格，成功大家賺，不成功大家一起輸</h2>
+<p class="label">重點：</p>
+<ul><li>董事長說制度會照上市公司邏輯規劃。</li><li>分配要公平，可拿去跟外部上市公司比較。</li><li>核心精神是大家共擔風險、共拿成果。</li><li>這次是大局，不是小打小鬧。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>你們放心，我現在規劃這些，會照上市公司的規則。反正我訂出來的東西，你可以拿去跟外面的上市公司比較。</p>
+<p>我們這次一定是公平分配。但記得一句話：沒有成功，大家就一起輸；成功，大家都賺大條。這次不是玩小，是玩大的。</p>
+<p>現在這個階段是關卡階段。人氣有了，接下來就靠執行力，所以壓力要很大。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-11">
+<h2>10. 台北診所要先解決的執行問題：合法、管線、空間分區、設備清單</h2>
+<p class="label">重點：</p>
+<ul><li>台北要問清楚到底能不能開，風險是什麼。</li><li>場地規劃要看水路：有水的地方做醫療區，沒有水的地方做諮詢、病房、溝通區。</li><li>若地面不能走管線，就架高地板走管。</li><li>修哥負責找設備廠商、開清單、比價。</li><li>採購要照制度，比價要嚴格落實。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>台北要去問清楚，到底能不能開，到底有什麼風險。門進去以後，哪邊有水、水路比較方便，那邊就做成醫療區。另一邊沒有水的地方，就做病房區、諮詢區、溝通區。</p>
+<p>有水那邊要放手術室，要有水、洗手台這些。如果地面不能走管線，就墊高走管，地板架高走管線。</p>
+<p>這個方向其實很好做，我看了就可以下指令，但執行還是你們要去執行。</p>
+<p>接下來設備、廠商、採購這些，修哥去找廠商，把清單開出來。現在外面需要哪些，我們到底要買哪些，修哥去負責。採購要比價，嚴格落實比價政策。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-12">
+<h2>11. 你們不是人頭，是實際經營者：有實權，就要負責任</h2>
+<p class="label">重點：</p>
+<ul><li>董事長定位自己負責策略方向。</li><li>核心團隊不是掛名人頭，是實際經營者。</li><li>有實權，未來才有實際獲利，也要承擔實際責任。</li><li>David 也不是人頭，系統完成後要負責相關工作。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>我現在做的，是負責策略方向。你們不是來當人頭，你們是來當實際經營者，所以這些事情還是你們要去處理，你們要對所有人交代。</p>
+<p>我只是定方向，但是你們有實權。David 也不是只是一個人頭，David 也有實權。接下來系統弄完之後，他也要負責。</p>
+<p>你有實權，以後才有實際獲利；你有實權，也要實際承擔責任。你要去面對大家。我的策略方向會定出來，但做下去還是你們去執行。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-13">
+<h2>12. 內控與帳務：不要再靠人情相信人，要靠制度管事</h2>
+<p class="label">重點：</p>
+<ul><li>董事長用過去經驗提醒大家，帳務與金流不能只靠信任。</li><li>現金帳、Key、權限、簽收、憑證都要有制度。</li><li>不能用人去相信人，要用制度、ERP、公開帳務、外部機制來管。</li><li>內控是為了保護經營者，也保護公司。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>以前我連帳都是給家人，才會讓人拿來做文章。現在不會了，我們現在都做標準，帳務公開。</p>
+<p>風險還是要預防。直接下來，風險承擔的是修哥，是你。所以所有的帳都要讓人看得到，哪裡有錢都要清楚。我會設計好 ERP 或內控機制，讓你不會被蒙蔽。</p>
+<p>以前就是內控完全沒有，錢可以隨時拿，現金帳沒有簽收、沒有憑證。換個人進去看，他就沒有辦法上下其手。</p>
+<p>所以重點是不要再用人來相信人。要用制度管事，不要用人情管事。人性就是這樣，不能只看一個人看起來純樸、看起來很老實。帳務、金流、權限、憑證，要一開始就設好。</p>
+<p>這不是我個人的官司問題，這是公司命大不大。公司如果因為個人的私心，把全部人拖下去，那就完了。所以我們現在要用制度來管事。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-14">
+<h2>13. 禮拜二台北看場：中午出發，下午一點開始，看兩個地方</h2>
+<p class="label">重點：</p>
+<ul><li>禮拜二中午出發，下午一點開始看。</li><li>至少安排兩個地方。</li><li>要跟仲介約好，預留時間。</li><li>看場前先把詳細問題問清楚。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>台北那個，我們禮拜二訂一下。禮拜二可能中午就出發，下午一點開始看。要安排先看哪裡，看完之後再看第二個地方，中間預留時間，跟仲介約好。</p>
+<p>禮拜二中午一點多就可以開始看。那些詳細的問題都要先去問。</p>
+<p>董事安排的話，如果其他人比較適合，就安排在康沐投資。康沐投資出去，也會是股東、董事的位置。先把基本位置喬好，方向已經定了，後續細節再調整。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-15">
+<h2>14. 療程、價格、網站研究：後面再做，先不要被細節拉走</h2>
+<p class="label">重點：</p>
+<ul><li>療程賣什麼、項目怎麼分，後續都可以調整。</li><li>可以研究韓國、台灣、大陸網站，看各地賣什麼。</li><li>定價策略可拆成：部分項目做韓國價或成本價犧牲打，部分項目照台灣價。</li><li>現階段不用把時間花在療程細節，先確定場地、公司架構、合法開設。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>細節後續再調整。比如療程要賣什麼、項目有哪些，都可以後面再調整。你後面要進什麼項目都可以，現在不用擔心。</p>
+<p>之後可以去把韓國網站、台灣網站、大陸網站找出來，看各地在賣什麼，針對他們的弱點來拆項目。哪一些項目當作犧牲打，做成本價、韓國價；哪一些項目照台灣價。</p>
+<p>我不會全部都韓國價，那不合理。就是把目錄拆開來，這一項用韓國價當犧牲打，其他項目照正常台灣價。這些我現在懶得想，因為現在不是最優先。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-16">
+<h2>15. 醫師合作策略：先把廟建好，神明自然會來</h2>
+<p class="label">重點：</p>
+<ul><li>現在不急著找正式合作醫師。</li><li>掛牌醫師可以先透過廠商找，月費大約六萬、八萬這類區間。</li><li>真正的主力醫師，等診所快裝潢好再帶來現場看。</li><li>要讓醫師看到漂亮場地、客源、陣容與公司發展，再談合作。</li><li>可以保留股票選擇權給醫師，讓他先不用投錢，後續看公司價值再進來。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>至於醫生是誰，現在講都太遠，不要去想。第一個掛牌醫生，找廠商幫你找，六萬、八萬都有。</p>
+<p>真正要談醫師合作，等到診所裝潢快完成的時候，你帶他來看現場，再跟他講。讓他看到我們的陣容、看到我們的資源，看到這間很漂亮，客人一定多。</p>
+<p>你可以跟醫師講，歡迎專業醫師一起合作。我們設備絕對不輸人家，重點是客人一定多。如果做得好，我們可以保留給醫生股票選擇權。你不用先投錢，失敗你就走人，賺你的診療或執業收入；如果你覺得公司有價值，想進來，我們保留股份選擇權給你。</p>
+<p>所以現在根本不急著談醫師。你現在只要確定診所可以安全、合法地開出來。其他不要想太遠。廟要先建好，廟建好，廟公會有，神明會有。事情不要亂套，摸太多東西會失去方向。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-17">
+<h2>16. 節奏控制：今天講得很熱，但要踩一下煞車，兩週內收款</h2>
+<p class="label">重點：</p>
+<ul><li>董事長承認今天講得很興奮，可能讓大家燒起來。</li><li>現在要稍微踩煞車，把節奏拉回執行。</li><li>但煞車不會踩太久，預計兩週內讓創始合夥人匯款。</li><li>名稱預查下來後，立刻開籌備處帳戶。</li><li>下週開始讓投資人匯款，拖久熱度會掉。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>今天講得有點恐怖，因為太興奮，講得有點 over，會讓他們燒起來開始行動。但現在要稍微踩一下煞車。油門踩下去會跑很快，不小心也會害死人，所以要把煞車踩一下。</p>
+<p>很多人聽完都很興奮，所以我們現在要稍微踩煞車，但這個煞車不會踩很久。我預計兩個禮拜內，讓那 80 幾個創始合夥人開始報名、開始匯款。</p>
+<p>你要等很久以後才跟他們收錢嗎？不可能。最慢兩個禮拜內要收錢，不然熱度會掉，出去講一講就沒了。</p>
+<p>所以這個禮拜名稱預查下來，我馬上去開籌備處帳戶。下個禮拜就開始讓他們匯款。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-18">
+<h2>17. 最後送件順序：投資款先進來，董監事最後補，收到差不多就送件</h2>
+<p class="label">重點：</p>
+<ul><li>董監事的匯款與最後名單，可以等投資人款項收得差不多再處理。</li><li>前面可以讓投資人慢慢匯，等收到一定程度，董監事再匯進去，直接送件。</li><li>先有康沐投資，才能設康瑞。</li><li>康匯與康沐投資可同步，康瑞最後。</li></ul>
+<p class="label">整理逐字稿：</p>
+<p>你們董監事的部分最後再做就好。等他們都匯得差不多，我們最後再處理。前面可以慢慢匯，匯到收得差不多，我們再把董監事的錢匯進去，直接送件。</p>
+<p>只要康沐投資先成立，才有辦法去設康瑞。康匯是同步的，康瑞是最後設立。大概就是這樣的做法。</p>
+<p>有什麼不行的地方，試一下還可以再問我。OK，一切在掌握之中。</p>
+<hr>
+</section>
+<section class="doc-section" id="section-19">
+<h2>後續工作清單</h2>
+<ul><li>確認公司名稱：康沐投資、康匯、康瑞的正式用字與預查狀態。</li><li>整理投資人名單：今天創始合夥 / 投資意向 86 人，確認聯絡、金額、合約狀態。</li><li>開籌備處帳戶：名稱預查下來後立即處理。</li><li>準備合約與匯款流程：下週開始讓投資人匯款，兩週內完成第一波收款。</li><li>法人代表與董監事名單：先排基本位置，投資款收得差不多後最後定稿。</li><li>台北場地法規清單：使用執照、醫療診所設置、消防、管線、水路、合法分區、風險。</li><li>尋找診所設置顧問：找能處理法規、消防、執照、功能規劃的公司。</li><li>禮拜二看場排程：下午 1 點開始，至少看兩處，仲介與交通時間要排好。</li><li>修哥設備任務：列出必備設備、廠商、報價與比價表。</li><li>David 系統任務：系統完成後，承接管理與內控相關責任。</li><li>內控制度：帳務公開、金流權限、簽收憑證、ERP、採購比價、權限控管要一開始就設計。</li><li>後續市場研究：韓國、台灣、大陸醫美項目與價格，拆出犧牲打項目與正常利潤項目。</li><li>醫師合作：掛牌醫師可先找廠商，主力合作醫師等診所快完成後再帶看、再談選擇權。</li></ul>
+</section>
+      </article>
+    </div>
+  </div>
+  <a class="top-link" href="#top" aria-label="回到頁首">↑</a>
+</body>
+</html>
